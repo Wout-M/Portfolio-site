@@ -9,8 +9,8 @@ import './index.css'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-     <Theme className='test' accentColor='violet'>
-            <App className='app' />
+     <Theme accentColor='violet'>
+            <App />
             <AnimatedCursor
                 innerSize={8}
                 outerSize={60}
