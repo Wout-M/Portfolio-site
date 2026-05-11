@@ -10,7 +10,9 @@ import pig from "../assets/pig.png";
 import wanderer from "../assets/wanderer.png";
 import icon from "../assets/icon.png";
 
-const links = [
+import type { Link, Project } from "./portfolio.interface";
+
+const links : Link[] = [
     {
         icon: <MailIcon />,
         url: "mailto:wout.mergaerts@gmail.com"
@@ -29,7 +31,7 @@ const links = [
     }
 ];
 
-const projects = [
+const projects : Project[] = [
     {
         name: "Hungry Pig",
         img: pig,
@@ -68,7 +70,7 @@ const projects = [
     {
         name: "Wanderer Bot",
         img: wanderer,
-        description: `A Discord bot for a fantasy themed reading server of a famous YouTuber. With the help of a menu it can \"sort\" people in their respective guild by giving them the correct role.`,
+        description: `A Discord bot for a fantasy themed reading server of a famous YouTuber. With the help of a menu it can "sort" people in their respective guild by giving them the correct role.`,
         technologies: ["Discord.NET", "Quartz.NET", ".NET 6", "Docker"],
         link: "https://github.com/Wout-M/Discord-Net-Bots",
         github: "https://github.com/Wout-M/Discord-Net-Bots"
