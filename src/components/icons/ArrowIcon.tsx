@@ -1,4 +1,4 @@
-export default function ArrowIcon({ className }) {
+export default function ArrowIcon({ className } : { className : string }) {
     return (
         <svg className={className} stroke="currentColor" fill="none" strokeWidth="2" viewBox="0 0 24 24" strokeLinecap="round" strokeLinejoin="round" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
             <line x1="7" y1="17" x2="17" y2="7"></line>
